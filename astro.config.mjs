@@ -9,6 +9,14 @@ import sitemap from '@astrojs/sitemap';
 
 import cloudflare from '@astrojs/cloudflare';
 
+// The adapter forwards these options to the Cloudflare Vite plugin.
+// Keep HTMLRewriter's global Element out of the browser's DOM types.
+/** @type {import('@astrojs/cloudflare').Options & Pick<import('@cloudflare/vite-plugin').PluginConfig, 'types'>} */
+const cloudflareOptions = {
+  imageService: 'compile',
+  types: { includeRuntime: false },
+};
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://feriados-chile.com',
@@ -19,7 +27,7 @@ export default defineConfig({
     react(),
     sitemap()
   ],
-  adapter: cloudflare({ imageService: 'compile' }),
+  adapter: cloudflare(cloudflareOptions),
   session: false,
   server: {
     host: '0.0.0.0'

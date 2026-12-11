@@ -31,8 +31,8 @@ tipo de feriado al que corresponde.
 
 ## ✔ Requisitos para desarrollo
 
-- Node.js
-- NPM / PNPM / Yarn ...
+- Node.js 26.15.0 LTS (`nvm use`)
+- npm (usar el lockfile versionado)
 
 
 ## 📦 Instalación
@@ -42,7 +42,8 @@ tipo de feriado al que corresponde.
 git clone
 
 # Instalar dependencias
-npm install
+nvm use
+npm ci
 
 # Iniciar el servidor de desarrollo
 npm run dev
