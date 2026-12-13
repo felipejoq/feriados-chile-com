@@ -20,18 +20,18 @@ Elige el año, la zona y si necesitas el año completo o un mes. Puedes incluir 
 
 | Lo que necesitas | Formato recomendado | Qué obtienes |
 | --- | --- | --- |
-| Poner el calendario en un escritorio, sala o carpeta | PDF anual | Una hoja con los doce meses y una segunda hoja con las fechas seleccionadas y sus fuentes. |
-| Organizar un mes concreto | PDF mensual | El mes elegido y la lista de feriados que coinciden con tus filtros, en tamaño A4. |
+| Poner el calendario en un escritorio, sala o carpeta | PDF anual | Un archivo de 12 hojas A4 horizontales, una por mes, con las fuentes legales al pie. |
+| Organizar un mes concreto | PDF mensual | Una hoja A4 horizontal con el mes elegido y los feriados que coinciden con tus filtros. |
 | Consultar los feriados junto a tus citas | Archivo `.ics` | Eventos de día completo para importar a una aplicación compatible. |
 | Saber cuántos días hábiles hay entre dos fechas | [Calculadora de días hábiles](/calculadora-dias-habiles-chile) | Un cálculo con detalle de fechas incluidas y excluidas. |
 
-El PDF utiliza texto y gráficos vectoriales, por lo que puedes ampliar o imprimir el documento sin depender de una captura de pantalla. Los símbolos **+** y **\*** acompañan los colores: el primero identifica un feriado seleccionado y el segundo uno irrenunciable del comercio. Así también puedes distinguirlos al imprimir en escala de grises.
+El PDF utiliza texto y gráficos vectoriales, por lo que puedes ampliar o imprimir el documento sin depender de una captura de pantalla. Cada día tiene su propia casilla. Los feriados llevan el nombre completo sobre un fondo verde salvia y los irrenunciables del comercio se distinguen por un asterisco (\*). Así puedes reconocerlos incluso al imprimir en blanco y negro.
 
 ## Cómo personalizar el calendario
 
 1. **Escoge el año revisado.** Esta versión incluye 2026 y 2027. No copiamos automáticamente esas fechas a años posteriores.
 2. **Selecciona la zona.** «Solo feriados nacionales» sirve para ver el calendario común del país. Las opciones locales agregan el feriado que corresponde a cada territorio.
-3. **Elige el período.** «Año completo» descarga todos los meses. Si eliges septiembre, por ejemplo, tanto el PDF como el `.ics` se limitan a septiembre.
+3. **Elige el período.** Con «Año completo» puedes guardar el PDF de 12 hojas o descargar un mes desde su vista previa. Si seleccionas septiembre en el menú, tanto el PDF como el `.ics` se limitan a septiembre.
 4. **Decide qué feriados incluir.** El filtro de irrenunciables es una selección parcial; no convierte los otros feriados en días ordinarios.
 5. **Revisa y descarga.** El contador indica cuántos feriados se incluirán. Los botones preparan el archivo con esas mismas opciones.
 

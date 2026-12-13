@@ -2,9 +2,28 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
 import {selectCalendarHolidays, calendarICS, monthGrid} from '../src/utils/holidays/calendar-export.ts';
+import {createCalendarPDF} from '../src/utils/holidays/calendar-pdf.ts';
 const holidays=[2026,2027].flatMap(year=>readdirSync(`src/content/holidays_${year}`).map(file=>({id:file.replace('.json',''),...JSON.parse(readFileSync(`src/content/holidays_${year}/${file}`))})));
 const options={year:2027,area:'national',month:0,onlyMandatory:false};
 const select=patch=>selectCalendarHolidays(holidays,{...options,...patch});
+test('annual PDF prints a separate landscape A4 page for each month of either year',()=>{
+ for(const year of [2026,2027]){
+  const pdf=createCalendarPDF(select({year}),{...options,year});
+  assert.equal(pdf.getNumberOfPages(),12);
+  for(let page=1;page<=12;page++){
+   pdf.setPage(page);
+   assert.equal(Math.round(pdf.internal.pageSize.getWidth()),297);
+   assert.equal(Math.round(pdf.internal.pageSize.getHeight()),210);
+  }
+ }
+});
+test('a monthly PDF fits on one sheet, including months without selected holidays',()=>{
+ for(const patch of [{month:2},{month:9},{month:8,area:'chillan'},{month:10,onlyMandatory:true}]){
+  const pdf=createCalendarPDF(select(patch),{...options,...patch});
+  assert.equal(pdf.getNumberOfPages(),1);
+  assert.ok(pdf.internal.pageSize.getWidth()>pdf.internal.pageSize.getHeight());
+ }
+});
 test('calendar exports dated holidays only, sorted, with local holidays opt-in',()=>{
  assert.equal(select({}).length,17);
  assert.equal(select({year:2026}).length,16);

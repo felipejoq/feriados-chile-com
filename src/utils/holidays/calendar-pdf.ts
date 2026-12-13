@@ -1,74 +1,128 @@
 import { jsPDF } from 'jspdf';
 import { REVIEWED_LABEL } from './coverage.ts';
-import { MONTHS, CALENDAR_PAGE, COMMERCE_SOURCE, calendarTitle, calendarSubtitle, legalSource, monthGrid, type CalendarOptions, type DatedHoliday } from './calendar-export.ts';
+import {
+  MONTHS, CALENDAR_PAGE, COMMERCE_SOURCE, calendarTitle, calendarSubtitle,
+  legalSource, monthGrid, type CalendarOptions, type DatedHoliday,
+} from './calendar-export.ts';
 
-/** Vector text and grids: printable A4, no screenshots or HTML rendering. */
-export function createCalendarPDF(holidays: DatedHoliday[], options: CalendarOptions): jsPDF {
- const pdf = new jsPDF({unit:'mm',format:'a4',compress:true});
- const green = [6,78,59] as const;
- pdf.setProperties({title:calendarTitle(options),author:'feriados-chile.com',subject:calendarSubtitle(options),creator:'Feriados de Chile'});
- function header(title: string) {
-  pdf.setFillColor(...green);pdf.rect(0,0,210,33,'F');
-  pdf.setTextColor(255,255,255);pdf.setFont('helvetica','bold');pdf.setFontSize(18);pdf.text(title,12,14);
-  pdf.setFont('helvetica','normal');pdf.setFontSize(9);pdf.text(calendarSubtitle(options),12,23);
-  pdf.setTextColor(30,41,59);
- }
- function drawMonth(month: number, x: number, y: number, width: number, height: number) {
-  const large=width>100, cellWidth=width/7, rowHeight=(height-16)/6;
-  pdf.setFont('helvetica','bold');pdf.setFontSize(large?14:10);pdf.setTextColor(...green);pdf.text(MONTHS[month-1],x,y+4);
-  pdf.setFontSize(large?9:7);
-  ['L','M','X','J','V','S','D'].forEach((label,i)=>pdf.text(label,x+cellWidth*(i+.5),y+11,{align:'center'}));
-  const highlighted=new Map(holidays.filter(h=>Number(h.date.slice(5,7))===month).map(h=>[Number(h.date.slice(8)),h]));
-  monthGrid(options.year,month).forEach((day,index)=>{
-   if(!day)return;
-   const col=index%7,row=Math.floor(index/7),cx=x+col*cellWidth,cy=y+14+row*rowHeight;
-   const holiday=highlighted.get(day);
-   if(holiday){
-    if(holiday.irrenunciable) pdf.setFillColor(254,230,173); else pdf.setFillColor(209,250,229);
-    pdf.roundedRect(cx+.5,cy,cellWidth-1,rowHeight-1,1,1,'F');
-   }
-   pdf.setFont('helvetica',holiday?'bold':'normal');
-   if(col>=5&&!holiday) pdf.setTextColor(100,116,139); else pdf.setTextColor(30,41,59);
-   pdf.setFontSize(large?13:8);
-   pdf.text(`${day}${holiday?.irrenunciable?'*':holiday?'+':''}`,cx+cellWidth/2,cy+rowHeight*.62,{align:'center'});
+const weekdays = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
+const sage = [177, 199, 167] as const;
+const paleSage = [229, 238, 224] as const;
+const border = [115, 139, 107] as const;
+const margin = 12;
+const width = 273;
+const column = width / 7;
+const top = 38;
+const bottom = 179;
+
+function drawName(pdf: jsPDF, name: string, x: number, y: number, height: number) {
+  // Keep every line below the date and within the cell, even in six-week months.
+  pdf.setFont('helvetica', 'bold');
+  let size = 10.5;
+  let lines: string[];
+  do {
+    pdf.setFontSize(size);
+    lines = pdf.splitTextToSize(name, column - 5);
+    if (lines.length * size * 1.15 * 25.4 / 72 <= height - 10) break;
+    size -= 0.5;
+  } while (size >= 7);
+  pdf.text(lines, x + 2.5, y + 12, { lineHeightFactor: 1.15 });
+}
+
+function drawGrid(pdf: jsPDF, year: number, month: number, holidays: DatedHoliday[]) {
+  const grid = monthGrid(year, month);
+  const weeks = grid.length / 7;
+  const height = (bottom - top) / weeks;
+  const byDay = new Map(holidays.map(h => [Number(h.date.slice(8)), h]));
+
+  pdf.setFillColor(...sage);
+  pdf.rect(margin, top - 10, width, 10, 'F');
+  pdf.setFont('helvetica', 'bold');
+  pdf.setFontSize(11);
+  weekdays.forEach((label, i) => {
+    pdf.text(label, margin + column * (i + 0.5), top - 3.6, { align: 'center' });
   });
- }
- function list(start: number) {
-  let y=start;
-  pdf.setFont('helvetica','bold');pdf.setFontSize(12);pdf.setTextColor(...green);pdf.text('Fechas incluidas y respaldo legal',12,y);y+=9;
-  if(!holidays.length){pdf.setFont('helvetica','normal');pdf.setFontSize(10);pdf.text('No hay feriados que coincidan con esta selección.',12,y);return;}
-  for(const h of holidays){
-   const legal=`${h.type==='Local'?h.beneficiaries:'Nacional'} | ${h.legalSupport}`;
-   pdf.setFont('helvetica','normal');pdf.setFontSize(7.5);
-   const legalLines: string[]=pdf.splitTextToSize(legal,152);
-   const rowHeight=6+legalLines.length*3.5;
-   if(y+rowHeight>253){pdf.addPage();header('Fechas y fuentes (continuación)');y=44;}
-   pdf.setFont('helvetica','bold');pdf.setFontSize(9);pdf.setTextColor(30,41,59);
-   const [,month,day]=h.date.split('-');
-   pdf.text(`${day}/${month}`,12,y);
-   pdf.text(`${h.description}${h.irrenunciable?' *':''}`,29,y);
-   pdf.setFont('helvetica','normal');pdf.setFontSize(7.5);pdf.setTextColor(71,85,105);pdf.text(legalLines,29,y+4);
-   pdf.setTextColor(...green);pdf.setFontSize(7);pdf.textWithLink('Fuente',187,y,{url:legalSource(h)});
-   y+=rowHeight;
-   pdf.setDrawColor(226,232,240);pdf.line(12,y-3,198,y-3);
+
+  grid.forEach((day, i) => {
+    if (!day) return;
+    const x = margin + (i % 7) * column;
+    const y = top + Math.floor(i / 7) * height;
+    const holiday = byDay.get(day);
+    if (holiday) {
+      pdf.setFillColor(...paleSage);
+      pdf.rect(x, y, column, height, 'F');
+      drawName(pdf, holiday.description || 'Feriado', x, y, height);
+    }
+    pdf.setFont('helvetica', holiday ? 'bold' : 'normal');
+    pdf.setFontSize(15);
+    pdf.text(String(day) + (holiday?.irrenunciable ? '*' : ''), x + 2.5, y + 6.7);
+  });
+
+  pdf.setDrawColor(...border);
+  pdf.setLineWidth(0.28);
+  pdf.rect(margin, top - 10, width, bottom - top + 10);
+  for (let i = 1; i < 7; i++) {
+    const x = margin + i * column;
+    pdf.line(x, top, x, bottom);
   }
- }
- header(calendarTitle(options));
- if(options.month){drawMonth(options.month,14,40,182,108);list(163);}
- else {
-  for(let i=0;i<12;i++)drawMonth(i+1,12+(i%3)*64,40+Math.floor(i/3)*51,58,46);
-  pdf.addPage();header(`Feriados ${options.year}: fechas y fuentes`);list(44);
- }
- const pages=pdf.getNumberOfPages();
- for(let page=1;page<=pages;page++){
-  pdf.setPage(page);pdf.setFont('helvetica','normal');pdf.setFontSize(8);pdf.setTextColor(51,65,85);
-  pdf.text('+ Feriado seleccionado. * Irrenunciable del comercio, con excepciones legales.',12,263);
-  pdf.textWithLink('Alcance y excepciones: Dirección del Trabajo',12,268,{url:COMMERCE_SOURCE});
-  pdf.setFontSize(7.5);
-  pdf.text(`Revisión: ${REVIEWED_LABEL}. Copia estática; no se actualiza automáticamente.`,12,274);
-  pdf.text('No incluye proyectos de ley ni añade eventos para todos los domingos.',12,279);
-  pdf.setTextColor(...green);pdf.textWithLink('feriados-chile.com/calendario-feriados-chile-descargar',12,286,{url:CALENDAR_PAGE});
-  pdf.setTextColor(71,85,105);pdf.text(`${page} / ${pages}`,198,286,{align:'right'});
- }
- return pdf;
+  for (let i = 0; i < weeks; i++) {
+    const y = top + i * height;
+    pdf.line(margin, y, margin + width, y);
+  }
+}
+
+function drawFooter(pdf: jsPDF, holidays: DatedHoliday[]) {
+  pdf.setFontSize(8.5);
+  pdf.setFont('helvetica', 'bold');
+  if (holidays.length) {
+    pdf.text('Fuentes legales', margin, 186);
+    let x = margin + 26;
+    pdf.setFont('helvetica', 'normal');
+    for (const h of holidays) {
+      const label = h.date.slice(8) + ' · ' + h.legalSupport;
+      const length = pdf.textWithLink(label, x, 186, { url: legalSource(h) });
+      pdf.line(x, 187, x + length, 187);
+      x += length + 7;
+    }
+  } else {
+    pdf.text('Sin feriados para la selección de este mes.', margin, 186);
+  }
+  pdf.setFont('helvetica', 'normal');
+  pdf.textWithLink('* Irrenunciable del comercio, con excepciones legales. Ver Dirección del Trabajo.', margin, 194, { url: COMMERCE_SOURCE });
+  pdf.text('Revisión del ' + REVIEWED_LABEL + ' · Copia sin actualización automática', margin + width, 194, { align: 'right' });
+}
+
+/** One printable landscape A4 sheet per month, including months with no matches. */
+export function createCalendarPDF(holidays: DatedHoliday[], options: CalendarOptions): jsPDF {
+  const pdf = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4', compress: true });
+  pdf.setProperties({
+    title: calendarTitle(options), author: 'feriados-chile.com',
+    subject: calendarSubtitle(options), creator: 'Feriados de Chile',
+  });
+  const months = options.month ? [options.month] : MONTHS.map((_, i) => i + 1);
+  months.forEach((month, index) => {
+    if (index) pdf.addPage('a4', 'landscape');
+    const entries = holidays.filter(h => Number(h.date.slice(5, 7)) === month);
+    pdf.setTextColor(0);
+    pdf.setFont('helvetica', 'bold');
+    pdf.setFontSize(30);
+    const title = MONTHS[month - 1];
+    pdf.text(title, margin, 20);
+    const badgeX = margin + pdf.getTextWidth(title) + 5;
+    pdf.setFillColor(...sage);
+    pdf.roundedRect(badgeX, 11, 23, 10, 1.5, 1.5, 'F');
+    pdf.setFontSize(17);
+    pdf.text(String(options.year), badgeX + 11.5, 18.1, { align: 'center' });
+
+    pdf.setFontSize(13);
+    const site = 'feriados-chile.com';
+    pdf.textWithLink(site, margin + width - pdf.getTextWidth(site), 14, { url: CALENDAR_PAGE });
+    pdf.setFont('helvetica', 'normal');
+    pdf.setFontSize(10);
+    pdf.text(calendarSubtitle(options), margin + width, 21, { align: 'right' });
+
+    drawGrid(pdf, options.year, month, entries);
+    drawFooter(pdf, entries);
+  });
+  return pdf;
 }
