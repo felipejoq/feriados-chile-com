@@ -66,7 +66,8 @@ export function selectCalendarHolidays(holidays: CalendarHoliday[], options: Cal
 export function monthGrid(year: number, month: number): (number|null)[] {
  const offset=(new Date(Date.UTC(year,month-1,1)).getUTCDay()+6)%7;
  const last=new Date(Date.UTC(year,month,0)).getUTCDate();
- return Array.from({length:42},(_,i)=>i>=offset && i<offset+last ? i-offset+1 : null);
+ const weeks=Math.ceil((offset+last)/7);
+ return Array.from({length:weeks*7},(_,i)=>i>=offset && i<offset+last ? i-offset+1 : null);
 }
 function escapeText(value: string): string {
  return value.replaceAll('\\','\\\\').replace(/\r\n|\r|\n/g,'\\n').replaceAll(',','\\,').replaceAll(';','\\;');
