@@ -14,7 +14,7 @@
 
 ## Desarrollo y comprobaciones
 
-Usar Node 26.15.0 LTS (`nvm use`) y las versiones de `package-lock.json`.
+Usar Node 26.15.1 LTS (`nvm use`) y las versiones de `package-lock.json`.
 
 ```sh
 npm ci
@@ -40,7 +40,7 @@ Crear un PR, revisar las comprobaciones y hacer merge.
 
 - Build: `npm run generate-types && npm test && npm run check && npm run build`.
 - Deploy: `npx cf deploy --prebuilt`.
-- Variable de compilación: `NODE_VERSION=26.15.0`.
+- Variable de compilación: `NODE_VERSION=26.15.1`.
 - El token de despliegue se administra en Cloudflare, nunca en el repositorio.
 
 Para una publicación manual autorizada: `npm run deploy` con `cf auth login` completado
