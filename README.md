@@ -31,7 +31,7 @@ tipo de feriado al que corresponde.
 
 ## ✔ Requisitos para desarrollo
 
-- Node.js 26.15.0 LTS (`nvm use`)
+- Node.js 26.15.1 LTS (`nvm use`)
 - npm (usar el lockfile versionado)
 
 
