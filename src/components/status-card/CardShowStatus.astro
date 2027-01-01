@@ -1,8 +1,9 @@
 ---
 import {actions} from "astro:actions";
-import {getTodayDateChile, getDaysUntilHoliday, longDate} from "../../utils/dates/date";
+import {getDaysUntilHoliday, longDate} from "../../utils/dates/date";
 
-const today = getTodayDateChile();
+interface Props { today: string; }
+const {today} = Astro.props;
 const [todayResult, nextResult] = await Promise.all([
     Astro.callAction(actions.TodayIsHoliday, today),
     Astro.callAction(actions.NextHoliday, today),
@@ -11,7 +12,7 @@ if (todayResult.error) throw new Error(todayResult.error.message);
 if (nextResult.error) throw new Error(nextResult.error.message);
 const {isHoliday, holidays} = todayResult.data;
 const {nextHoliday} = nextResult.data;
-const days = nextHoliday?.date ? getDaysUntilHoliday(nextHoliday.date) : 0;
+const days = nextHoliday?.date ? getDaysUntilHoliday(nextHoliday.date, today) : 0;
 const palette = isHoliday
     ? {panel: 'border-emerald-200 bg-emerald-50', label: 'text-emerald-800', heading: 'text-emerald-950', text: 'text-emerald-900', divider: 'border-emerald-200'}
     : {panel: 'border-amber-200 bg-amber-50', label: 'text-amber-800', heading: 'text-amber-950', text: 'text-amber-900', divider: 'border-amber-200'};

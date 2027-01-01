@@ -5,6 +5,8 @@ export interface CalendarHoliday extends PlannerHoliday {
  legalSupport: string;
  irrenunciable: boolean;
  articleUrl?: string;
+ // Preserve published ICS identities when an article changes the Astro slug.
+ calendarId?: string;
 }
 export type DatedHoliday = CalendarHoliday & {date: string};
 export interface CalendarOptions {year: number; area: Area; month: number; onlyMandatory: boolean}
@@ -84,7 +86,7 @@ export function calendarICS(holidays: DatedHoliday[], options: CalendarOptions, 
   const end=new Date(Date.parse(`${h.date}T00:00:00Z`)+86400000).toISOString().slice(0,10);
   const area=h.type==='Local' ? h.beneficiaries || 'Local' : 'Nacional';
   const description=[`Ámbito: ${area}.`,h.irrenunciable ? 'Irrenunciable para dependientes del comercio, con excepciones legales. Consulta la Dirección del Trabajo: '+COMMERCE_SOURCE : 'No pertenece a los cinco feriados irrenunciables del comercio.',`Respaldo: ${h.legalSupport}.`, `Fuente oficial: ${legalSource(h)}`,`Revisión: ${REVIEWED_LABEL}. Copia descargada, sin actualización automática.`, `Más información: ${h.articleUrl || CALENDAR_PAGE}`].join('\n');
-  lines.push('BEGIN:VEVENT',`UID:${encodeURIComponent(h.id)}-${options.year}@feriados-chile.com`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${h.date.replaceAll('-','')}`,`DTEND;VALUE=DATE:${end.replaceAll('-','')}`,`SUMMARY:${escapeText(h.description || 'Feriado')}`,`DESCRIPTION:${escapeText(description)}`,`URL:${h.articleUrl || CALENDAR_PAGE}`,'TRANSP:TRANSPARENT','END:VEVENT');
+  lines.push('BEGIN:VEVENT',`UID:${encodeURIComponent(h.calendarId ?? h.id)}-${options.year}@feriados-chile.com`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${h.date.replaceAll('-','')}`,`DTEND;VALUE=DATE:${end.replaceAll('-','')}`,`SUMMARY:${escapeText(h.description || 'Feriado')}`,`DESCRIPTION:${escapeText(description)}`,`URL:${h.articleUrl || CALENDAR_PAGE}`,'TRANSP:TRANSPARENT','END:VEVENT');
  }
  return lines.map(foldLine).join('\r\n')+'\r\nEND:VCALENDAR\r\n';
 }

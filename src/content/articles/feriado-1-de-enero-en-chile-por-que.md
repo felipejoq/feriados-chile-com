@@ -7,6 +7,7 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/ano-nuevo-chile-1-de-enero.webp"  
 alt_text: "Fuegos artificiales celebrando el Año Nuevo en Chile"  
 slug: "ano-nuevo-en-chile-1-de-enero"
+updatedDate: "2027-01-01"
 ---
 
 El **1 de enero** inaugura el calendario con uno de los feriados más reconocidos y celebrados a nivel mundial: el **Año Nuevo**. En Chile, esta fecha no solo marca el cambio de año, sino también una pausa colectiva para cerrar ciclos, recargar energías y mirar el futuro con expectativa. Es un día atravesado por rituales, encuentros y la sensación compartida de estar comenzando algo nuevo.
@@ -17,10 +18,10 @@ El **1 de enero** inaugura el calendario con uno de los feriados más reconocido
 * **Carácter:** Irrenunciable
 * **Respaldo legal:**
 
-  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=22740), que establece los feriados legales en Chile.
-  * [Ley 19.973](https://www.bcn.cl/leychile/navegar?idNorma=214552), que declara ciertos feriados como irrenunciables para el comercio.
+  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=23639), que establece los feriados legales en Chile.
+  * [Ley 19.973](https://www.bcn.cl/leychile/navegar?idNorma=230132), que declara ciertos feriados como irrenunciables para el comercio.
 
-Estas normas garantizan que el **1 de enero** sea un día de descanso obligatorio, reforzando su carácter de pausa nacional, especialmente para los trabajadores del comercio.
+El **viernes 1 de enero de 2027** da inicio a un fin de semana largo hasta el domingo 3 para quienes descansan sábado y domingo. La [Dirección del Trabajo](https://dt.gob.cl/portal/1628/w3-article-95017.html) detalla las excepciones al descanso irrenunciable del comercio.
 
 ## ¿Qué se Celebra el 1 de Enero?
 

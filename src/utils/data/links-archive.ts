@@ -1,29 +1,10 @@
 import type {LinkItem} from "../../interfaces/navbar/links-items.ts";
 
+import {HOLIDAY_COLLECTION_BY_YEAR} from "../holidays/holidayCollection.ts";
+
 export const linkList: LinkItem[] = [
-  {
-    text: "Inicio",
-    target: "_self",
-    href: "/"
-  },
-  {
-    text:"2027",
-    target:"_self",
-    href:"/2027"
-  },
-  {
-    text:"2026",
-    target:"_self",
-    href:"/2026"
-  },
-  {
-    text:"2025",
-    target:"_self",
-    href:"/2025"
-  },
-  {
-    text:"2024",
-    target:"_self",
-    href:"/2024"
-  }
-]
+  {text: "Inicio", target: "_self", href: "/"},
+  ...Object.keys(HOLIDAY_COLLECTION_BY_YEAR).reverse().map(year => ({
+    text: year, target: "_self", href: `/${year}`,
+  })),
+];

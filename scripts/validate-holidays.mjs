@@ -64,7 +64,15 @@ for (const [year, expected] of Object.entries(expectedCalendars)) {
     `${year}: cantidad inesperada de feriados`,
   );
 
+  assert.deepEqual(holidays.map(h => h.description).sort(), Object.keys(expected).sort(),
+    `${year}: falta una festividad o hay nombres duplicados`);
+  const areas = new Map([
+    ['asalto-toma-morro-de-arica', 'Región de Arica y Parinacota'],
+    ['nacimiento-procer-de-la-patria', 'Comunas de Chillán y Chillán Viejo'],
+  ]);
   for (const holiday of holidays) {
+    assert.equal(holiday.type === 'Local', areas.has(holiday.id), `${year}: ámbito de ${holiday.id}`);
+    assert.equal(holiday.beneficiaries, areas.get(holiday.id), `${year}: beneficiarios de ${holiday.id}`);
     if (holiday.date && holiday.type !== 'Especial') assert.ok(legalSource(holiday).startsWith('https://www.bcn.cl/'));
     assert.ok(expected[holiday.description], `${year}: feriado inesperado: ${holiday.description}`);
     assert.deepEqual(

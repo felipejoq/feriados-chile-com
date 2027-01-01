@@ -33,6 +33,7 @@ const holidaySchema = z.object({
     slug: z.string().optional(),
     date: z.string().nullable().optional(),
     icon: z.string().optional(),
+    calendarId: z.string().optional(),
     article: reference('articles').optional(),
 });
 

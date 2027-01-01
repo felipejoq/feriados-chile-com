@@ -1,6 +1,6 @@
 ---
 title: "Calendario de feriados de Chile: descargar PDF e importar al celular"
-description: "Personaliza los feriados de Chile 2026 y 2027 por zona, mes y tipo. Descarga un PDF para imprimir o un archivo ICS para Google Calendar, Outlook y Apple Calendar."
+description: "Descarga el calendario de feriados de Chile 2027 en PDF o ICS para Google Calendar, Outlook y Apple Calendar. Filtra por zona y mes o consulta el archivo de 2026."
 keywords: ["calendario Chile 2027 para imprimir", "descargar feriados Chile PDF", "feriados Chile Google Calendar", "calendario feriados ICS", "feriados irrenunciables 2027"]
 date: "2026-11-06"
 author: "feriados-chile.com"
@@ -8,6 +8,7 @@ image: "https://media.feriados-chile.com/assets/images/calendario-feriados-chile
 alt_text: "Ilustración de hojas de calendario y un lápiz sobre una mesa frente a una ventana con vista a los Andes"
 slug: "calendario-feriados-chile-descargar"
 tool: "download-calendar"
+updatedDate: "2027-01-01"
 ---
 
 Tener los feriados a mano ayuda a coordinar una entrega, organizar una salida o revisar una fecha antes de proponer una reunión. Aquí puedes **personalizar un calendario de Chile y descargarlo en PDF o en formato `.ics`**, con feriados revisados para 2026 y 2027. La vista previa, el PDF y el archivo de calendario utilizan la misma selección.
@@ -98,4 +99,4 @@ El calendario descargable, la calculadora de días hábiles y el planificador ut
 
 Para quien descarga, la regla práctica es revisar el año y la fecha de revisión del documento antes de usarlo, y obtener una nueva copia cuando corresponda. Si buscas combinar feriados con días de vacaciones, consulta además el [planificador de fines de semana largos](/fines-de-semana-largos-chile-2027).
 
-**Fecha de revisión: 6 de noviembre de 2026.** La información procede de normas y documentación oficial enlazadas; las propuestas todavía no aprobadas no se presentan como feriados confirmados.
+**Fecha de revisión: 1 de enero de 2027.** La información procede de normas y documentación oficial enlazadas; las propuestas todavía no aprobadas no se presentan como feriados confirmados.

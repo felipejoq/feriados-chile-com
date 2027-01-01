@@ -7,6 +7,7 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/nacimiento-procer-independencia-chillan.webp"
 alt_text: "Monumento a Bernardo O'Higgins en Chillán, prócer de la independencia de Chile"
 slug: "nacimiento-procer-independencia-chillan"
+updatedDate: "2027-01-01"
 ---
 
 Cada **20 de agosto**, las comunas de **Chillán y Chillán Viejo** celebran un feriado que ninguna otra región del país comparte: el aniversario del nacimiento de **Bernardo O'Higgins Riquelme**, el hombre que proclamó la independencia de Chile y se convirtió en su primer Director Supremo. Una fecha íntimamente ligada a la tierra que lo vio nacer.
@@ -16,9 +17,7 @@ Cada **20 de agosto**, las comunas de **Chillán y Chillán Viejo** celebran un 
 - **Categoría:** Local
 - **Carácter:** Renunciable
 - **Beneficiarios:** Trabajadores de las comunas de Chillán y Chillán Viejo
-- **Respaldo legal:**
-  - [Ley 16.535](https://www.bcn.cl/leychile/navegar?idNorma=28826): establece el feriado en la ciudad de Chillán por el nacimiento del prócer.
-  - [Ley 20.768](https://www.bcn.cl/leychile/navegar?idNorma=1053605): extiende el feriado a la comuna de Chillán Viejo.
+- **Respaldo legal:** la [Ley 20.768](https://www.bcn.cl/leychile/navegar?idNorma=1065534) fija el feriado del 20 de agosto en ambas comunas. En 2027 cae viernes.
 
 ## Bernardo O'Higgins: El Padre de la Patria
 

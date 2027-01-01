@@ -6,6 +6,7 @@ date: "2024-10-26"
 author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/por-que-es-feriado-el-19-de-septiembre-en-chile.jpg"
 alt_text: "Celebración del Día de las Glorias del Ejército en Chile"
+updatedDate: "2027-01-01"
 slug: "por-que-es-feriado-el-19-de-septiembre-en-chile"
 ---
 
@@ -21,7 +22,7 @@ El 19 de septiembre se caracteriza por desfiles militares y ceremonias oficiales
 
 ## La Ley 20.629 y su Impacto
 
-En 2012, se promulgó la [Ley 20.629](https://www.bcn.cl/leychile/navegar?idNorma=1043726), que declara el 19 de septiembre como feriado irrenunciable para los trabajadores del comercio. Esta ley asegura que estos trabajadores puedan disfrutar del feriado junto a sus familias y participar en las festividades. La normativa es una muestra del reconocimiento de la importancia de este día para todos los chilenos.
+En 2012, se promulgó la [Ley 20.629](https://www.bcn.cl/leychile/navegar?idLey=20629), que declara el 19 de septiembre como feriado irrenunciable para los trabajadores del comercio. En 2027 el 19 cae domingo. La [Dirección del Trabajo](https://dt.gob.cl/portal/1628/w3-article-95017.html) detalla las actividades exceptuadas.
 
 ## Desfiles y Tradiciones
 

@@ -7,6 +7,7 @@ interface Props { holiday: Holiday & { id: string }; headingLevel?: 2 | 3; }
 const {holiday, headingLevel = 3} = Astro.props;
 const Heading = headingLevel === 2 ? 'h2' : 'h3';
 const date = holiday.date;
+const formatted = date ? longDate(date) : "";
 const month = date ? new Intl.DateTimeFormat('es-CL', {month: 'short', timeZone: 'UTC'}).format(new Date(`${date}T00:00:00Z`)).replace('.', '') : '';
 ---
 <article
@@ -18,7 +19,7 @@ const month = date ? new Intl.DateTimeFormat('es-CL', {month: 'short', timeZone:
   data-holiday-date={holiday.date || ''}
   data-holiday-beneficiaries={(holiday.beneficiaries || '').toLowerCase()}
   data-holiday-legal={holiday.legalSupport.toLowerCase()}
-  data-holiday-long-date={holiday.date ? longDate(holiday.date).toLowerCase() : ''}
+  data-holiday-long-date={formatted.toLowerCase()}
 >
   <div class="flex items-start gap-3 sm:gap-4">
     <div aria-hidden="true" class="w-12 shrink-0 rounded-lg bg-slate-100 py-2 text-center text-slate-800 sm:w-14">
@@ -30,7 +31,7 @@ const month = date ? new Intl.DateTimeFormat('es-CL', {month: 'short', timeZone:
         {holiday.icon && <span aria-hidden="true" class="mr-1">{holiday.icon}</span>}
         {holiday.slug ? <a class="hover:underline focus-visible:outline-2 focus-visible:outline-emerald-700" href={holiday.slug}>{holiday.description}</a> : holiday.description}
       </Heading>
-      <p class="mt-1 text-sm text-slate-600">{date ? <time datetime={date}>{longDate(date)}</time> : 'Sin una fecha única en el calendario'}</p>
+      <p class="mt-1 text-sm text-slate-600">{date ? <time datetime={date}>{formatted}</time> : 'Sin una fecha única en el calendario'}</p>
       <div class="mt-2 flex flex-wrap gap-1.5 text-xs">
         <span class="rounded bg-slate-100 px-2 py-1 text-slate-700">{holiday.type}</span>
         <span class:list={["rounded px-2 py-1", holiday.irrenunciable ? 'bg-amber-100 text-amber-950 font-medium' : 'bg-slate-100 text-slate-600']}>{holiday.irrenunciable ? 'Irrenunciable' : 'Renunciable'}</span>

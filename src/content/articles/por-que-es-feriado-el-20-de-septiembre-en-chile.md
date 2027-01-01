@@ -1,19 +1,20 @@
 ---
-title: "🤔 ¿Por qué es Feriado el 20 de Septiembre en Chile?"
-description: "💡 Explora el motivo detrás del feriado del 20 de septiembre en Chile y su importancia para prolongar las Fiestas Patrias, promoviendo la unidad, el descanso y el turismo interno en el país."
+title: "¿Cuándo es feriado el 17 o el 20 de septiembre en Chile?"
+description: "En 2027 el viernes 17 de septiembre es feriado y el lunes 20 es día hábil. Revisa qué regla se aplica en Fiestas Patrias."
 keywords: ["feriado 20 septiembre Chile", "Fiestas Patrias Chile", "fin de semana largo", "feriado adicional en septiembre"]
 date: "2024-10-26"
 author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/por-que-es-feriado-el-20-de-septiembre-en-Chile.jpg"
-alt_text: "Celebración de Fiestas Patrias en Chile con el feriado del 20 de septiembre"
+alt_text: "Celebración de Fiestas Patrias en Chile"
 slug: "por-que-es-feriado-el-20-de-septiembre-en-chile"
+updatedDate: "2027-01-01"
 ---
 
-El 20 de septiembre es un día que, en ciertos años, se convierte en feriado en Chile, complementando las celebraciones de las Fiestas Patrias. Este día adicional se añade para permitir a los chilenos disfrutar de un fin de semana largo y aprovechar al máximo las festividades del 18 y 19 de septiembre.
+En **2027 el viernes 17 de septiembre es feriado** porque el 18 cae sábado y el 19, domingo. La [Ley 20.983](https://www.bcn.cl/leychile/navegar?i=1098384) establece esta regla. El lunes 20 de septiembre de 2027 es día hábil.
 
 ## ¿Por Qué se Declara Feriado?
 
-La [Ley 20.215](https://www.bcn.cl/leychile/navegar?idNorma=264651), promulgada en 2007, establece que si el 18 y 19 de septiembre caen en mitad de semana (martes y miércoles, o miércoles y jueves), se declara feriado el lunes 17 o el viernes 20 de septiembre. Esta medida busca facilitar un fin de semana largo, permitiendo que las personas puedan descansar y celebrar más tiempo.
+La [Ley 20.215](https://www.bcn.cl/leychile/navegar?idLey=20215), promulgada en 2007, establece que si el 18 y 19 de septiembre caen en mitad de semana (martes y miércoles, o miércoles y jueves), se declara feriado el lunes 17 o el viernes 20 de septiembre. Esta medida busca facilitar un fin de semana largo, permitiendo que las personas puedan descansar y celebrar más tiempo.
 
 ## Un Fin de Semana Largo para Todos
 

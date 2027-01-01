@@ -26,7 +26,7 @@ const { isHoliday, message, holidays } = data;
               {message}
             </p>
             <p class="text-emerald-600 text-sm mt-1">
-              {longDate(holidays[0].date)}
+              {longDate(holidays[0].date ?? undefined)}
             </p>
           </div>
         </div>

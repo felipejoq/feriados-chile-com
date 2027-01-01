@@ -1,6 +1,6 @@
 ---
 title: "Calculadora de días hábiles en Chile: cuenta fechas y feriados"
-description: "Cuenta días hábiles entre fechas o suma un plazo con feriados de Chile 2026 y 2027. Calendario explicativo, feriados locales y ejemplos paso a paso."
+description: "Calcula días hábiles en Chile en 2027 y 2026. Cuenta días entre fechas o suma un plazo con feriados nacionales y locales."
 keywords: ["calculadora días hábiles Chile", "contar días hábiles", "sumar días hábiles", "días hábiles y corridos", "días laborales 2027"]
 date: "2026-11-06"
 author: "feriados-chile.com"
@@ -8,11 +8,12 @@ image: "https://media.feriados-chile.com/assets/images/calculadora-dias-habiles-
 alt_text: "Ilustración de una agenda con casillas verdes y amarillas sobre un escritorio frente a la cordillera de los Andes"
 slug: "calculadora-dias-habiles-chile"
 tool: "business-days"
+updatedDate: "2027-01-01"
 ---
 
 **Diez días hábiles no siempre equivalen a dos semanas.** Un feriado entre medio, la localidad elegida o contar el día inicial pueden cambiar la fecha resultante. Esta calculadora permite revisar esas diferencias: cuenta los días de lunes a viernes que no son feriados y muestra cada fecha incluida o descartada.
 
-Puedes usarla para organizar una entrega, comparar períodos o preparar una solicitud de vacaciones. Está disponible para **2026 y 2027**, con feriados revisados al **6 de noviembre de 2026**. No necesita registro. El resultado muestra sus supuestos y se puede compartir mediante un enlace que recupera las mismas opciones.
+Puedes usarla para organizar una entrega, comparar períodos o preparar una solicitud de vacaciones. Está disponible para **2026 y 2027**, con feriados revisados al **1 de enero de 2027**. No necesita registro. El resultado muestra sus supuestos y se puede compartir mediante un enlace que recupera las mismas opciones.
 
 ## Cómo usar la calculadora
 
@@ -110,7 +111,7 @@ La calculadora excluye los feriados aplicables tanto si son irrenunciables como 
 
 ### ¿El 31 de diciembre se excluye?
 
-No se excluye por el solo hecho del cierre bancario. El **31 de diciembre de 2026 cae jueves y el de 2027, viernes**: ambos se cuentan como hábiles en esta herramienta. Si necesitas una operación bancaria, revisa sus condiciones específicas. Puedes consultar la [explicación del cierre bancario del 31 de diciembre](/porque-es-feriado-el-31-de-diciembre).
+No se excluye por el solo hecho del cierre bancario. El **31 de diciembre de 2026 fue jueves y el de 2027 cae viernes**: ambos se cuentan como hábiles en esta herramienta. Si necesitas una operación bancaria, revisa sus condiciones específicas. Puedes consultar la [explicación del cierre bancario del 31 de diciembre](/porque-es-feriado-el-31-de-diciembre).
 
 ### ¿Por qué no puedo calcular 2028 o cualquier año anterior?
 
@@ -131,4 +132,4 @@ Puedes contrastar las fechas festivas con los calendarios de [Chile 2026](/2026)
 - [Ley 20.663: feriado de Arica y Parinacota](https://www.bcn.cl/leychile/navegar?idLey=20663).
 - [Ley 20.768: feriado de Chillán y Chillán Viejo](https://www.bcn.cl/leychile/navegar?idNorma=1065534).
 
-**Revisión de contenido y feriados: 6 de noviembre de 2026.** Una nueva ley o convocatoria oficial puede modificar las fechas disponibles; comprueba nuevamente el calendario antes de depender de un resultado para una gestión importante.
+**Revisión de contenido y feriados: 1 de enero de 2027.** Una nueva ley o convocatoria oficial puede modificar las fechas disponibles; comprueba nuevamente el calendario antes de depender de un resultado para una gestión importante.

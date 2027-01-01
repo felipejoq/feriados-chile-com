@@ -26,7 +26,11 @@ function MonthPreview({year,month,holidays}:{year:number;month:number;holidays:D
 export default function DownloadableCalendar({holidays}:{holidays:CalendarHoliday[]}) {
  const [options,setOptions]=useState<CalendarOptions>({year:DEFAULT_YEAR,area:'national',month:0,onlyMandatory:false});
  const [ready,setReady]=useState(false),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[error,setError]=useState('');
- useEffect(()=>setReady(true),[]);
+ useEffect(()=>{
+  const year = Number(new URLSearchParams(window.location.search).get('anio'));
+  if (REVIEWED_YEARS.includes(year)) setOptions(previous => ({...previous, year}));
+  setReady(true);
+ },[]);
  const selected=selectCalendarHolidays(holidays,options);
  const months=options.month?[options.month]:Array.from({length:12},(_,i)=>i+1);
  function update(patch:Partial<CalendarOptions>){setOptions(previous=>({...previous,...patch}));setMessage('');setError('');}

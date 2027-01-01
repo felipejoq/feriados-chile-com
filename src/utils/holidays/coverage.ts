@@ -1,7 +1,7 @@
 // Extend only after verifying legislation and dates, registering the collection,
 // and adding independent expectations to scripts/validate-holidays.mjs.
 export const REVIEWED_YEARS: readonly number[] = [2026, 2027];
-export const REVIEWED_ON = '2026-11-06';
+export const REVIEWED_ON = '2027-01-01';
 export const REVIEWED_LABEL = new Intl.DateTimeFormat('es-CL', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(`${REVIEWED_ON}T12:00:00Z`));
 export const COVERAGE_LABEL = REVIEWED_YEARS.join(' y ');
 export const DEFAULT_YEAR = REVIEWED_YEARS.at(-1)!;

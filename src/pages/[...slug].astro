@@ -14,15 +14,9 @@ import ArticleHolidayBanner from "../components/status-card/ArticleHolidayBanner
 export const getStaticPaths = (async () => {
   const articles = await getCollection("articles");
 
-  const collectionsWithYear = [
-    { name: 'holidays_2024' as const, year: 2024 },
-    { name: 'holidays_2025' as const, year: 2025 },
-    { name: 'holidays_2026' as const, year: 2026 },
-    { name: 'holidays_2027' as const, year: 2027 },
-  ];
-
   const allHolidays: { data: any; year: number }[] = [];
-  for (const { name, year } of collectionsWithYear) {
+  for (const [key, name] of Object.entries(HOLIDAY_COLLECTION_BY_YEAR)) {
+    const year = Number(key);
     const holidays = await getCollection(name);
     for (const h of holidays) {
       // Resolver la referencia al artículo usando getEntry()
@@ -39,19 +33,19 @@ export const getStaticPaths = (async () => {
   return articles.map(articleItem => {
     const relatedHolidays = allHolidays.filter(h =>
       h.data.resolvedArticle?.id === articleItem.id
-    );
+    ).sort((a, b) => b.year - a.year);
 
     const holidayData = relatedHolidays.length > 0
       ? {
           description: relatedHolidays[0].data.description,
           type: relatedHolidays[0].data.type,
           irrenunciable: relatedHolidays[0].data.irrenunciable,
-          legalSupport: relatedHolidays[0].data.legalSupport,
           beneficiaries: relatedHolidays[0].data.beneficiaries,
           icon: relatedHolidays[0].data.icon,
           occurrences: relatedHolidays.map(h => ({
             year: h.year,
             date: h.data.date,
+            legalSupport: h.data.legalSupport,
           })),
         }
       : null;
@@ -159,7 +153,6 @@ const breadcrumbSchema = {
                 description={holidayData.description}
                 type={holidayData.type}
                 irrenunciable={holidayData.irrenunciable}
-                legalSupport={holidayData.legalSupport}
                 beneficiaries={holidayData.beneficiaries}
                 icon={holidayData.icon}
                 occurrences={holidayData.occurrences}

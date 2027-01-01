@@ -1,5 +1,5 @@
 ---
-title: "✨ Por qué es feriado el Domingo, 08 de diciembre en Chile"
+title: "✨ Por qué es feriado el 8 de diciembre en Chile"
 description: "😱 Explora el significado y origen del feriado del 8 de diciembre en Chile 🙏, dedicado a la Inmaculada Concepción, y su impacto cultural y social en la vida de los chilenos."
 keywords: ["feriado 8 diciembre Chile", "Inmaculada Concepción Chile", "feriados religiosos en Chile", "por qué es feriado 8 diciembre"]
 date: "2024-10-26"
@@ -7,13 +7,14 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/porque-es-feriado-el-08-de-diciembre-en-chile.jpg"
 alt_text: "Imagen de la Virgen María representando el feriado de la Inmaculada Concepción el 8 de diciembre en Chile"
 slug: "feriado-domingo-08-diciembre-chile"
+updatedDate: "2027-01-01"
 ---
 
-El 8 de diciembre es un día especial en Chile, marcado por la celebración de la **Inmaculada Concepción**. Este feriado religioso, establecido desde hace más de un siglo, tiene un profundo significado en la cultura y la tradición cristiana del país. En este artículo, exploraremos el origen de este feriado, su significado y su relevancia en la vida de los chilenos.
+El miércoles 8 de diciembre de 2027 es feriado en Chile, marcado por la celebración de la **Inmaculada Concepción**. Este feriado religioso, establecido desde hace más de un siglo, tiene un profundo significado en la cultura y la tradición cristiana del país. En este artículo, exploraremos el origen de este feriado, su significado y su relevancia en la vida de los chilenos.
 
 ## Origen del feriado del 8 de diciembre
 
-El feriado del 8 de diciembre en Chile tiene sus raíces en la [Ley N° 2977](https://www.bcn.cl/leychile/navegar?idNorma=23639), promulgada el 1 de febrero de 1915. Esta ley establece varios días festivos religiosos y cívicos, incluyendo la Inmaculada Concepción. La festividad celebra la creencia de que la Virgen María fue concebida sin pecado original, un dogma importante dentro de la Iglesia Católica.
+El feriado del 8 de diciembre en Chile tiene sus raíces en la [Ley N° 2977](https://www.bcn.cl/leychile/navegar?idNorma=23639), de 1915. Esta ley establece varios días festivos religiosos y cívicos, incluyendo la Inmaculada Concepción. La festividad celebra la creencia de que la Virgen María fue concebida sin pecado original, un dogma importante dentro de la Iglesia Católica.
 
 ### Fundamento religioso
 
