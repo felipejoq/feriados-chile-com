@@ -7,9 +7,10 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/sabado-santo-chile-semana-santa.webp"  
 alt_text: "Iglesia en silencio durante el Sábado Santo en Chile"  
 slug: "sabado-santo-en-chile-semana-santa"
+updatedDate: "2027-01-01"
 ---
 
-El **Sábado Santo**, que en **2025 se conmemora el 19 de abril**, es una jornada marcada por el silencio, la espera y la esperanza dentro de la **Semana Santa**. Forma parte del **Triduo Pascual** y recuerda el tiempo en que el cuerpo de Jesucristo permaneció en el sepulcro, entre la crucifixión y la resurrección.
+El **Sábado Santo**, que en **2027 se conmemora el 27 de marzo**, es una jornada marcada por el silencio, la espera y la esperanza dentro de la **Semana Santa**. Forma parte del **Triduo Pascual** y recuerda el tiempo en que el cuerpo de Jesucristo permaneció en el sepulcro, entre la crucifixión y la resurrección.
 
 En Chile, este día es considerado un **feriado religioso renunciable**, lo que permite que algunas actividades comerciales funcionen si existe acuerdo entre empleadores y trabajadores.
 
@@ -19,7 +20,7 @@ En Chile, este día es considerado un **feriado religioso renunciable**, lo que 
 * **Carácter:** Renunciable
 * **Respaldo legal:**
 
-  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=22740), que establece los feriados legales en Chile.
+  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=23639), que establece los feriados legales en Chile.
 
 Este respaldo normativo reconoce al Sábado Santo como feriado nacional, respetando la diversidad de formas en que las personas viven esta fecha.
 
@@ -45,7 +46,7 @@ El Sábado Santo suele ser un día tranquilo. Algunas personas lo aprovechan par
 
 ### Servicios y Funcionamiento del País
 
-| Servicio           | Funcionamiento 19 de abril                   |
+| Servicio           | Funcionamiento 27 de marzo                   |
 | ------------------ | -------------------------------------------- |
 | Comercio           | Abierto o cerrado según decisión empresarial |
 | Transporte público | Operativo con horarios habituales            |

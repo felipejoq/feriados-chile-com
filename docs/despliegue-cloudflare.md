@@ -5,7 +5,7 @@
 - Worker: `feriados-chile`, cuenta Personal Account.
 - Dominio de producción: `https://feriados-chile.com`.
 - Dirección técnica: `https://feriados-chile.felpe-an.workers.dev`.
-- Astro prerenderiza los artículos y calendarios; Workers ejecuta las islas de servidor, las acciones y el 404.
+- Astro prerenderiza los artículos y archivos anuales. Workers genera la portada sin caché en cada solicitud y ejecuta las islas de servidor, las acciones y el 404.
 - Se conserva `America/Santiago` para las fechas calculadas en cada solicitud.
 - Imágenes: bucket R2 `feriados-chile`, dominio `media.feriados-chile.com`.
 - No se requieren bases de datos, sesiones, KV ni Cloudflare Images. Las imágenes de Astro se optimizan al compilar.

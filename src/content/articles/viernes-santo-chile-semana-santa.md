@@ -7,9 +7,10 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/viernes-santo-en-chile-semana-santa.webp"  
 alt_text: "Procesión religiosa del Viernes Santo en Chile durante Semana Santa"  
 slug: "viernes-santo-en-chile-semana-santa"
+updatedDate: "2027-01-01"
 ---
 
-El **Viernes Santo** es uno de los días más solemnes y significativos del calendario religioso en Chile y en gran parte del mundo cristiano. En **2025 se conmemora el 18 de abril**, dentro del marco de la **Semana Santa**, recordando la pasión y muerte de Jesucristo en la cruz. Es una jornada marcada por el recogimiento, el respeto y la reflexión espiritual.
+El **Viernes Santo** es uno de los días más solemnes y significativos del calendario religioso en Chile y en gran parte del mundo cristiano. En **2027 se conmemora el 26 de marzo**, dentro del marco de la **Semana Santa**, recordando la pasión y muerte de Jesucristo en la cruz. Es una jornada marcada por el recogimiento, el respeto y la reflexión espiritual.
 
 ## Tipo de Feriado
 
@@ -17,7 +18,7 @@ El **Viernes Santo** es uno de los días más solemnes y significativos del cale
 * **Carácter:** Renunciable
 * **Respaldo legal:**
 
-  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=22740), que establece los feriados legales en Chile.
+  * [Ley 2.977](https://www.bcn.cl/leychile/navegar?idNorma=23639), que establece los feriados legales en Chile.
 
 Este respaldo legal reconoce al Viernes Santo como feriado nacional, permitiendo que cada persona y comunidad decida cómo vivir esta fecha según sus creencias y tradiciones.
 
@@ -48,7 +49,7 @@ Al ser un feriado **renunciable**, algunas actividades comerciales pueden funcio
 
 ### Servicios y Funcionamiento del País
 
-| Servicio           | Funcionamiento 18 de abril                    |
+| Servicio           | Funcionamiento 26 de marzo                    |
 | ------------------ | --------------------------------------------- |
 | Comercio           | Abierto o cerrado según decisión empresarial  |
 | Transporte público | Operativo con horarios habituales o reducidos |

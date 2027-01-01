@@ -25,7 +25,12 @@ export default defineConfig({
   },
   integrations: [
     react(),
-    sitemap()
+    sitemap({
+      serialize(item) {
+        if (new URL(item.url).pathname !== '/') item.url = item.url.replace(/\/$/, '');
+        return item;
+      },
+    })
   ],
   adapter: cloudflare(cloudflareOptions),
   session: false,

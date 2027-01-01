@@ -7,6 +7,7 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/asalto-toma-morro-de-arica-chile.webp"
 alt_text: "El Morro de Arica con la bandera chilena, símbolo del feriado regional del 7 de junio"
 slug: "asalto-toma-morro-de-arica-chile"
+updatedDate: "2027-01-01"
 ---
 
 Cada **7 de junio**, la **Región de Arica y Parinacota** celebra un feriado regional que recuerda uno de los episodios más intensos de la Guerra del Pacífico: el **Asalto y Toma del Morro de Arica**, ocurrido en 1880. Una batalla que duró apenas minutos, pero cuyo resultado marcó el destino de una ciudad y de una región entera.
@@ -16,7 +17,7 @@ Cada **7 de junio**, la **Región de Arica y Parinacota** celebra un feriado reg
 - **Categoría:** Local
 - **Carácter:** Renunciable
 - **Beneficiarios:** Trabajadores de la Región de Arica y Parinacota
-- **Respaldo legal:** [Ley 20.663](https://www.bcn.cl/leychile/navegar?idNorma=1038737), promulgada el 28 de enero de 2013, que establece este feriado regional en reconocimiento a la gesta histórica.
+- **Respaldo legal:** la [Ley 20.663](https://www.bcn.cl/leychile/navegar?idLey=20663) fija el feriado regional el 7 de junio de cada año. En 2027 cae lunes.
 
 ## El Contexto: La Guerra del Pacífico
 

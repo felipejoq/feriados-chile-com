@@ -7,6 +7,7 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/porque-es-feriado-el-16-de-julio-en-chile.jpg"
 alt_text: "Celebración de la Virgen del Carmen en Chile"
 slug: "por-que-es-feriado-el-16-de-julio-en-chile"
+updatedDate: "2027-01-01"
 ---
 
 **Contexto Histórico:** El 16 de julio es un día significativo en Chile debido a la celebración de la **Fiesta de la Virgen del Carmen**. Esta festividad tiene profundas raíces históricas y culturales en el país, reflejando la devoción de los chilenos hacia la Virgen del Carmen, quien es considerada la patrona y generala de las Fuerzas Armadas de Chile.
@@ -21,7 +22,7 @@ El 16 de julio se celebra con una serie de actividades religiosas y culturales e
 
 ## Reconocimiento Oficial
 
-La celebración del 16 de julio como feriado nacional está consagrada en la [Ley 20.148](https://www.bcn.cl/leychile/navegar?idNorma=257080&idVersion=200701), promulgada el 21 de diciembre de 2006. Esta ley establece que "El día 16 de julio de cada año será feriado legal en todo el territorio de la República". Este reconocimiento oficial subraya la relevancia de la Virgen del Carmen no solo en el ámbito religioso, sino también como un elemento integrador de la sociedad chilena.
+La celebración del 16 de julio como feriado nacional está consagrada en la [Ley 20.148](https://www.bcn.cl/leychile/navegar?idNorma=257080). En 2027, la fiesta de la Virgen del Carmen cae el **viernes 16 de julio**.
 
 ## Impacto en la Sociedad Chilena
 

@@ -7,9 +7,10 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/dia-del-trabajador-chile.webp"  
 alt_text: "Día del trabajador"  
 slug: "dia-del-trabajador"
+updatedDate: "2027-01-01"
 ---
 
-El **Día Nacional del Trabajo**, que en **2026 se conmemora el 1 de mayo**, es uno de los feriados civiles más significativos del calendario chileno. Esta fecha rinde homenaje a las y los trabajadores, reconociendo su aporte al desarrollo del país y recordando las históricas luchas por condiciones laborales justas, dignas y seguras.
+El **Día Nacional del Trabajo**, que en **2027 cae el sábado 1 de mayo**, es uno de los feriados civiles más significativos del calendario chileno. Esta fecha rinde homenaje a las y los trabajadores, reconociendo su aporte al desarrollo del país y recordando las históricas luchas por condiciones laborales justas, dignas y seguras.
 
 Más allá de ser un día libre, el Primero de Mayo tiene una profunda carga social, histórica y simbólica, tanto en Chile como en gran parte del mundo.
 
@@ -19,9 +20,9 @@ Más allá de ser un día libre, el Primero de Mayo tiene una profunda carga soc
 - **Carácter:** Irrenunciable ✊  
 - **Respaldo legal:**  
   - **Código del Trabajo**, que regula los derechos y deberes fundamentales de trabajadores y empleadores en Chile.  
-  - [Ley 19.973](https://www.bcn.cl/leychile/navegar?idNorma=214552), que declara irrenunciables determinados feriados para los trabajadores del comercio.
+  - [Ley 19.973](https://www.bcn.cl/leychile/navegar?idNorma=230132), que declara irrenunciables determinados feriados para los trabajadores del comercio.
 
-Gracias a esta normativa, el **1 de mayo** es un día de descanso obligatorio e irrenunciable, especialmente protegido por la legislación laboral chilena.
+El 1 de mayo es obligatorio e irrenunciable para los dependientes del comercio, con las [excepciones que detalla la Dirección del Trabajo](https://dt.gob.cl/portal/1628/w3-article-95017.html).
 
 ## ¿Qué se Conmemora el 1 de Mayo?
 

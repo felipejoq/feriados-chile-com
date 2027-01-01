@@ -65,8 +65,7 @@ ejecuta las comprobaciones, compila y despliega automáticamente.
 
 ## Datos
 
-ℹ️ Los datos de los feriados chilenos se obtienen desde la API de [Feriados Chile](https://apis.digital.gob.cl/fl/). Servicio
-oficial del gobierno de chile.
+Los calendarios se mantienen en `src/content/holidays_AAAA` y se contrastan con la legislación chilena y fuentes oficiales. Consulta el [procedimiento de revisión anual](docs/actualizacion-calendarios.md). Ejecuta `npm run validate:holidays` y `npm test` antes de publicar cambios.
 
 ## Información
 

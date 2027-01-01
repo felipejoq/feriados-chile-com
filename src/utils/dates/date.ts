@@ -1,4 +1,5 @@
-import { now, fromISO, fromJSDate } from "./dayjs-wrapper.ts";
+import { civilDate, now, fromISO, fromJSDate } from "./dayjs-wrapper.ts";
+import {calendarForChile, daysBetween} from "./calendar.ts";
 import type { Dayjs } from "dayjs";
 
 // Obtener la fecha local en formato corto (sin hora) como string
@@ -8,13 +9,14 @@ export const getDate = (date = new Date()): string => {
 
 // Obtener la fecha actual en Chile en formato ISO (YYYY-MM-DD)
 export const getTodayDateChile = (): string => {
-  return now().format('YYYY-MM-DD');
+  return calendarForChile().today;
 };
 
 // Formato largo de fecha (ej.: "Domingo, 11 de mayo 2025")
 export const longDate = (isoDate?: string): string => {
   const dateStr = isoDate ?? getTodayDateChile();
-  const date = fromISO(dateStr);
+  // A holiday is a civil date. Formatting it requires no timezone conversion.
+  const date = civilDate(dateStr);
 
   const dayName = date.format('dddd');
   const day = date.format('DD');
@@ -38,22 +40,8 @@ export const isSameDay = (date1: string, date2: string): boolean => {
   return d1 === d2;
 };
 
-// Verifica si hoy es domingo en horario chileno
-export const isSundayInTimeZone = (): boolean => {
-  return now().day() === 0; // 0 = Domingo en Day.js
-};
-
-// Ordenar dos feriados por fecha
-export const sortHolidays = (a: any, b: any) => {
-  if (!a.date || !b.date) return 0;
-
-  const dateA = fromISO(a.date);
-  const dateB = fromISO(b.date);
-
-  if (dateA.isBefore(dateB)) return -1;
-  if (dateA.isAfter(dateB)) return 1;
-  return 0;
-};
+export const sortHolidays = (a: {date?: string | null}, b: {date?: string | null}) =>
+  (a.date || '9999').localeCompare(b.date || '9999');
 
 // Determina si una fecha ocurre después de otra (ambas string ISO)
 export const isAfter = (dateISOString1: string, dateISOString2: string): boolean => {
@@ -71,23 +59,8 @@ export const getNextSunday = (fromDate?: Dayjs): string => {
   return nextSunday.format('YYYY-MM-DD');
 };
 
-// Obtener la cantidad de días hasta un feriado
-export const getDaysUntilHoliday = (holidayDate: string): number => {
-  const today = now();
-  const holiday = fromISO(holidayDate);
-  
-  // Calcular diferencia de días usando dayjs (respeta timezone)
-  const todayFormatted = today.format('YYYY-MM-DD');
-  const holidayFormatted = holiday.format('YYYY-MM-DD');
-  
-  // Convetir a milisegundos usando la misma zona horaria
-  const todayTime = new Date(todayFormatted + 'T00:00:00').getTime();
-  const holidayTime = new Date(holidayFormatted + 'T00:00:00').getTime();
-  
-  const daysRemaining = Math.ceil((holidayTime - todayTime) / (1000 * 60 * 60 * 24));
-  
-  return Math.max(0, daysRemaining);
-};
+export const getDaysUntilHoliday = (holidayDate: string, today = getTodayDateChile()): number =>
+  Math.max(0, daysBetween(today, holidayDate));
 
 // Calcular el porcentaje de progreso hasta un feriado
 // Usa el último feriado como punto de partida (0%) y el próximo como meta (100%)

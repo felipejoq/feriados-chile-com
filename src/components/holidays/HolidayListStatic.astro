@@ -3,11 +3,11 @@ import {getCollection} from "astro:content";
 import type {Holiday} from "../../interfaces/holidays/holiday.ts";
 import HolidayCard from "./HolidayCard.astro";
 import HolidaySchema from "./HolidaySchema.astro";
-import {getCurrentHolidayCollectionName, getHolidayCollectionName, type SupportedHolidayYear} from "../../utils/holidays/holidayCollection.ts";
+import {HOLIDAY_COLLECTION_BY_YEAR, type SupportedHolidayYear} from "../../utils/holidays/holidayCollection.ts";
 
-interface Props { year?: SupportedHolidayYear; includeRecurring?: boolean; }
+interface Props { year: SupportedHolidayYear; includeRecurring?: boolean; }
 const {year, includeRecurring = false} = Astro.props;
-const holidaysCollection = await getCollection(year ? getHolidayCollectionName(year) : getCurrentHolidayCollectionName());
+const holidaysCollection = await getCollection(HOLIDAY_COLLECTION_BY_YEAR[year]);
 
 const holidays = holidaysCollection
   .map(holidayItem => ({
@@ -22,7 +22,7 @@ const holidays = holidaysCollection
 <div class="flex flex-col w-full gap-3" id="holiday-list">
   {
     holidays.map((holiday) => (
-      <HolidayCard holiday={holiday} headingLevel={year ? 2 : 3} />
+      <HolidayCard holiday={holiday} headingLevel={Astro.url.pathname === '/' ? 3 : 2} />
     ))
   }
   <p id="no-results-message" class="text-center text-gray-500 hidden">No hay feriados para mostrar.</p>

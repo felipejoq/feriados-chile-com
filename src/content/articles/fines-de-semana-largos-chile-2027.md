@@ -1,16 +1,17 @@
 ---
 title: "Fines de semana largos en Chile 2027: calendario y planificador"
-description: "Revisa los 9 fines de semana largos nacionales de 2027, calcula días de vacaciones y descarga tu plan. Incluye los feriados restantes de 2026 y posibles cambios."
-keywords: ["fines de semana largos Chile 2027", "feriados 2027", "planificador vacaciones Chile", "feriados diciembre 2026"]
+description: "Revisa los 9 fines de semana largos nacionales de 2027, calcula días de vacaciones y descarga tu plan. Incluye los feriados locales de Arica y de las comunas de Chillán y Chillán Viejo."
+keywords: ["fines de semana largos Chile 2027", "feriados 2027", "planificador vacaciones Chile", "feriados septiembre 2027"]
 date: "2026-11-06"
 author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/fines-de-semana-largos-chile-2027-ilustracion.webp"
 alt_text: "Ilustración de dos viajeros junto a un lago del sur de Chile, rodeado de araucarias y un volcán nevado"
 slug: "fines-de-semana-largos-chile-2027"
 tool: "long-weekends"
+updatedDate: "2027-01-01"
 ---
 
-Con las leyes vigentes revisadas al **6 de noviembre de 2026**, 2027 tiene **17 fechas de feriados nacionales y 9 fines de semana largos** para quienes descansan sábado y domingo. Los feriados locales se cuentan aparte. El cierre bancario del 31 de diciembre tampoco integra esos totales.
+Con las leyes vigentes revisadas al **1 de enero de 2027**, 2027 tiene **17 fechas de feriados nacionales y 9 fines de semana largos** para quienes descansan sábado y domingo. Los feriados locales se cuentan aparte. El cierre bancario del 31 de diciembre tampoco integra esos totales.
 
 El planificador permite elegir zona y hasta dos días de vacaciones. Cada resultado indica qué fechas tendrías que solicitar. Son propuestas de organización personal: el descanso efectivo depende de tu jornada, actividad y acuerdo con tu empleador. El archivo `.ics` puede importarse en Google Calendar, Apple Calendar u Outlook; descargarlo no reserva vacaciones ni crea una suscripción.
 
@@ -80,12 +81,7 @@ En diciembre de 2027, el feriado del miércoles 8 permite unir cinco días si ac
 
 Al aumentar el presupuesto de vacaciones aparecen opciones alternativas que pueden superponerse. Elige el bloque que te sirva; no sumes los días de resultados superpuestos. El cálculo se limita al año seleccionado para no asumir fechas del año siguiente que aún no están incluidas.
 
-## ¿Qué feriados quedan de 2026?
-
-Desde la revisión del 6 de noviembre quedan dos fechas nacionales, además de los domingos:
-
-- **Martes 8 de diciembre:** Inmaculada Concepción. Con el lunes 7 acordado como vacaciones, puedes unir el 5 al 8 de diciembre.
-- **Viernes 25 de diciembre:** Navidad. Forma el fin de semana largo del 25 al 27 de diciembre.
+## ¿Qué feriados son irrenunciables en el comercio en 2027?
 
 La [Dirección del Trabajo](https://dt.gob.cl/portal/1628/w3-article-95017.html) identifica cinco feriados obligatorios e irrenunciables para dependientes del comercio: 1 de enero, 1 de mayo, 18 y 19 de septiembre y 25 de diciembre, con las excepciones legales de ciertas actividades. Esa condición no significa que todas las personas, independientemente de su trabajo, tengan el mismo régimen de descanso.
 
@@ -95,8 +91,8 @@ La [Dirección del Trabajo](https://dt.gob.cl/portal/1628/w3-article-95017.html)
 
 ## ¿Habrá elecciones o feriados nuevos en 2027?
 
-No encontramos una convocatoria oficial que añada un feriado electoral a lo que queda de 2026 o al calendario de 2027, en la revisión del **6 de noviembre de 2026**. La información institucional de [Servel sobre el presupuesto 2027](https://www.servel.cl/Ch/app/consejo-directivo-de-servel-abordo-el-presupuesto-2027-con-el-ministro-del-interior/noticias/) sitúa la preparación tecnológica y de personal en 2027 para el ciclo electoral de **2028 y 2029**. Eso respalda la ausencia de elecciones ordinarias en 2027; no permite descartar futuras convocatorias extraordinarias o plebiscitos.
+Al **1 de enero de 2027** no encontramos una convocatoria oficial que agregue un feriado electoral al calendario de 2027. [Servel prepara los procesos electorales de 2028 y 2029](https://www.servel.cl/Ch/app/servel-realiza-consulta-al-mercado-para-procesos-electorales-2028-2029/sin-categoria/). Una convocatoria extraordinaria podría cambiar el calendario.
 
-Sí identificamos una iniciativa que conviene seguir: el [boletín 18399-06 de la Cámara](https://camara.cl/legislacion/ProyectosDeLey/autores.aspx?prmBOLETIN=18399-06&prmID=19078), que propone un feriado regional el 10 de agosto de 2026 y 2027 en reemplazo de los feriados que indica, relacionado con San Lorenzo en Tarapacá. La ficha consultada lo sitúa en comisión mixta por rechazo de la idea de legislar. **Es una propuesta en tramitación, no una fecha confirmada**, y no está incorporada en los cálculos.
+El [boletín 18399-06 de la Cámara](https://camara.cl/legislacion/ProyectosDeLey/autores.aspx?prmBOLETIN=18399-06&prmID=19078) propone un feriado regional el 10 de agosto de 2026 y 2027 en reemplazo de los feriados que indica, relacionado con San Lorenzo en Tarapacá. La ficha consultada lo sitúa en comisión mixta por rechazo de la idea de legislar. **Es una propuesta en tramitación, no una fecha confirmada**, y no está incorporada en los cálculos.
 
 Los días puente, proyectos de ley y anuncios no se convierten automáticamente en feriados. Este calendario aplica las normas vigentes a la fecha de revisión; nuevas leyes o convocatorias oficiales podrían modificarlo. Antes de cerrar una reserva, revisa nuevamente las fuentes oficiales y las condiciones de tu jornada.

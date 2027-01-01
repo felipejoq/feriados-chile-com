@@ -27,6 +27,7 @@ export const dayjsChile = (date?: string | Date | dayjs.Dayjs | null) => {
 };
 
 export const now = () => dayjs().tz(CHILE_TIMEZONE);
+export const civilDate = (isoString: string) => dayjs.utc(isoString);
 
 export const fromISO = (isoString: string) => {
   return dayjs.tz(isoString, 'YYYY-MM-DD', CHILE_TIMEZONE);

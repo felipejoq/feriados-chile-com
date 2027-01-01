@@ -1,39 +1,23 @@
 import {defineAction} from "astro:actions";
 import {z} from "astro/zod";
 import {getCollection} from "astro:content";
-import {isAfter, isSameDay, isSundayInTimeZone, longDate, sortHolidays} from "../../utils/dates/date.ts";
+import {longDate, sortHolidays} from "../../utils/dates/date.ts";
+import {isSunday} from "../../utils/dates/calendar.ts";
 import type {Holiday} from "../../interfaces/holidays/holiday.ts";
-import {getHolidayCollectionName, HOLIDAY_COLLECTION_BY_YEAR} from "../../utils/holidays/holidayCollection.ts";
+import {HOLIDAY_COLLECTION_BY_YEAR, type SupportedHolidayYear} from "../../utils/holidays/holidayCollection.ts";
 
 export const TodayIsHoliday = defineAction({
   accept: 'json',
-  input: z.string(),
+  input: z.iso.date(),
   handler: async (today) => {
-    const collectionName = getHolidayCollectionName(today.slice(0, 4));
-    const holidaysCollection = await getCollection(collectionName) as {data: Holiday}[];
-
-    const holidaysFound = holidaysCollection.filter(({data}) => {
-      return data.date !== null && data.date !== undefined
-        && isSameDay(data.date, today)
-        && data.description !== "Todos los días Domingos";
-    }).map(({data}) => data) as Holiday[];
-
-    const result = [];
-
-    // Check if today is Sunday in Chile Continental
-    if (isSundayInTimeZone()) {
-      const sundayHoliday = holidaysCollection.find(({data}) => {
-        return data.description === "Todos los días Domingos";
-      });
-      if(sundayHoliday) {
-        result.push(sundayHoliday.data as Holiday);
-      }
+    const year = Number(today.slice(0, 4)) as SupportedHolidayYear;
+    const name = HOLIDAY_COLLECTION_BY_YEAR[year];
+    const entries = name ? await getCollection(name) : [];
+    const holidays = entries.filter(({data}) => data.date === today).map(({data}) => data);
+    if (isSunday(today)) {
+      const sunday = entries.find(({data}) => data.description === "Todos los días Domingos");
+      if (sunday) holidays.push(sunday.data);
     }
-
-    const holidays = [
-      ...holidaysFound,
-      ...result,
-    ] as Holiday[];
 
     const message = holidays.length > 0
       ? `🎉 ¡Hoy es feriado!`
@@ -49,12 +33,12 @@ export const TodayIsHoliday = defineAction({
 
 export const NextHoliday = defineAction({
   accept: 'json',
-  input: z.string(), // Fecha actual en formato 'YYYY-MM-DD'
+  input: z.iso.date(), // Fecha actual en formato 'YYYY-MM-DD'
   handler: async (today) => {
     const collections = await Promise.all(
-      Object.values(HOLIDAY_COLLECTION_BY_YEAR).map((collectionName) =>
-        getCollection(collectionName)
-      )
+      Object.entries(HOLIDAY_COLLECTION_BY_YEAR)
+        .filter(([year]) => year >= today.slice(0, 4))
+        .map(([, name]) => getCollection(name))
     );
     const holidaysCollection = collections.flat() as { data: Holiday }[];
 
@@ -62,7 +46,7 @@ export const NextHoliday = defineAction({
       .filter(({ data }) =>
         data.date &&
         data.description !== "Todos los días Domingos" &&
-        isAfter(data.date, today)
+        data.date > today
       )
       .map(({ data }) => data)
       .sort(sortHolidays);

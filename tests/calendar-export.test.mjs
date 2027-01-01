@@ -72,3 +72,8 @@ test('official sources work with Astro glob IDs derived from the content slug',(
  const fromAstro=select({month:1}).map(h=>({...h,id:h.slug}));
  assert.ok(calendarICS(fromAstro,options).includes('BEGIN:VEVENT'));
 });
+test('el nuevo detalle del 17 de septiembre conserva el UID publicado en 2026', () => {
+ const fromAstro = select({month:9}).map(h => ({...h, id:h.slug}));
+ const ics = calendarICS(fromAstro, options).replace(/\r\n /g, '');
+ assert.ok(ics.includes('UID:feriado-adicional-fiestas-patrias-2027@feriados-chile.com'));
+});

@@ -1,19 +1,22 @@
 ---
-title: "👉 ¿Por qué es Feriado el 12 de Octubre en Chile?"
-description: "✨ Descubre el significado histórico y cultural del 12 de octubre en Chile, ✅ conocido como el Día del Encuentro de Dos Mundos. Conoce cómo este feriado celebra la diversidad cultural y el encuentro entre Europa y América."
+title: "Encuentro de Dos Mundos en Chile y el traslado del feriado del 12 de octubre"
+description: "Conoce el origen del Encuentro de Dos Mundos y por qué en 2027 el feriado del 12 de octubre se celebra el lunes 11."
 keywords: ["feriado 12 octubre Chile", "Día del Encuentro de Dos Mundos", "feriado cultural Chile", "por qué es feriado 12 octubre"]
 date: "2024-10-26"
 author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/por-que-es-feriado-el-12-de-octubre-en-chile.jpg"
 alt_text: "Celebración del Día del Encuentro de Dos Mundos en Chile"
 slug: "por-que-es-feriado-el-12-de-octubre-en-chile"
+updatedDate: "2027-01-01"
 ---
+
+En 2027 el 12 de octubre cae martes y el feriado se traslada al **lunes 11 de octubre**, según la [Ley 19.668](https://www.bcn.cl/leychile/navegar?i=160270).
 
 El 12 de octubre es una fecha significativa en Chile, celebrada como el **Día del Encuentro de Dos Mundos**. Este feriado conmemora el avistamiento de América por Cristóbal Colón en 1492, marcando el inicio de un intercambio cultural entre Europa y América. En Chile, esta fecha tiene un profundo significado histórico y cultural.
 
 ## El Origen del Feriado
 
-La normativa que rige este feriado está contenida en la [Ley 3.810](https://www.bcn.cl/leychile/navegar?idNorma=24262), promulgada el 17 de octubre de 1921. Esta ley declara el 12 de octubre como un día de celebración nacional, originalmente conocido como el **Día de la Raza**. La intención era reconocer el impacto del encuentro entre culturas, aunque con el tiempo su nombre y significado han evolucionado.
+La normativa que rige este feriado está contenida en la [Ley 3.810](https://www.bcn.cl/leychile/navegar?idLey=3810). Esta ley declara el 12 de octubre como un día de celebración nacional, originalmente conocido como el **Día de la Raza**. La intención era reconocer el impacto del encuentro entre culturas, aunque con el tiempo su nombre y significado han evolucionado.
 
 ## Contexto Histórico
 

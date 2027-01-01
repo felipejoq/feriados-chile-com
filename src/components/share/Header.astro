@@ -9,14 +9,11 @@ interface Props {
 }
 
 const {year} = Astro.props;
-
-const finalYear = year ? year : new Date().getFullYear();
-
 ---
 <header class="flex justify-center w-full">
     <BrandSite>
         <SiteTitle>
-            Feriados de Chile <TitleBadge>{finalYear}</TitleBadge>
+            Feriados de Chile {year && <TitleBadge>{year}</TitleBadge>}
         </SiteTitle>
         <SiteDescription>
             Calendario completo de días feriados en Chile

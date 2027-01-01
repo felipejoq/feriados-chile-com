@@ -15,7 +15,7 @@ const downloadable = REVIEWED_YEARS.includes(year);
         <header class="mb-4">
             <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
                 <h1 id="archive-title" class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Feriados de Chile {year}</h1>
-                {downloadable && <a href="/calendario-feriados-chile-descargar" class="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline underline-offset-4">Descargar calendario <span aria-hidden="true" class="ml-1">↓</span></a>}
+                {downloadable && <a href={`/calendario-feriados-chile-descargar?anio=${year}`} class="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline underline-offset-4">Descargar calendario <span aria-hidden="true" class="ml-1">↓</span></a>}
             </div>
             <p class="mt-2 text-sm leading-relaxed text-slate-600">Explora el calendario de {year}. Los feriados locales indican dónde se aplican; las fechas especiales conservan su clasificación.</p>
         </header>

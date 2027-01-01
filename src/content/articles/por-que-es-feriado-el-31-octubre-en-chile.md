@@ -7,13 +7,14 @@ author: "feriados-chile.com"
 image: "https://media.feriados-chile.com/assets/images/por-que-es-feriado-el-27-de-octubre-en-chile.jpg"
 alt_text: "Celebración del Día de las Iglesias Evangélicas y Protestantes en Chile"
 slug: "por-que-es-feriado-el-31-octubre-en-chile"
+updatedDate: "2027-01-01"
 ---
 
 El 31 de octubre es un día significativo en Chile, marcado por la celebración del **Día de las Iglesias Evangélicas y Protestantes**. Esta fecha, reconocida como feriado nacional, destaca la importancia de la diversidad religiosa en el país y celebra el impacto de las comunidades evangélicas y protestantes en la sociedad chilena. En este artículo, exploraremos el origen de este feriado, su significado y su relevancia en la vida de los chilenos.
 
 ## Origen del Día de las Iglesias Evangélicas y Protestantes
 
-El Día de las Iglesias Evangélicas y Protestantes se estableció oficialmente como feriado nacional en Chile a través de la [Ley N° 20.299](https://www.bcn.cl/leychile/navegar?idNorma=279294), promulgada el 27 de diciembre de 2008. Esta ley fue el resultado de un esfuerzo conjunto de diversas organizaciones religiosas evangélicas y protestantes que buscaban un reconocimiento oficial de su contribución a la sociedad chilena. La elección del 31 de octubre no es accidental; esta fecha coincide con el *Día de la Reforma Protestante*, que conmemora el momento en 1517 cuando Martín Lutero clavó sus 95 tesis en la puerta de la iglesia del castillo de Wittenberg, marcando el inicio de la Reforma protestante.
+El Día de las Iglesias Evangélicas y Protestantes se estableció oficialmente como feriado nacional en Chile a través de la [Ley N° 20.299](https://www.bcn.cl/leychile/navegar?idLey=20299). En 2027 cae domingo y se mantiene el 31 de octubre. Esta ley fue el resultado de un esfuerzo conjunto de diversas organizaciones religiosas evangélicas y protestantes que buscaban un reconocimiento oficial de su contribución a la sociedad chilena. La elección del 31 de octubre no es accidental; esta fecha coincide con el *Día de la Reforma Protestante*, que conmemora el momento en 1517 cuando Martín Lutero clavó sus 95 tesis en la puerta de la iglesia del castillo de Wittenberg, marcando el inicio de la Reforma protestante.
 
 ## La Reforma Protestante y su Significado
 
@@ -47,4 +48,4 @@ El 31 de octubre, las comunidades evangélicas y protestantes en todo Chile orga
 
 El feriado del 31 de octubre en Chile, conocido como el Día de las Iglesias Evangélicas y Protestantes, es una celebración de la diversidad religiosa y un reconocimiento de la significativa contribución de estas comunidades al país. Más allá de ser un día de descanso, es una oportunidad para reflexionar sobre los valores de tolerancia, respeto y servicio que estas iglesias encarnan. En un mundo cada vez más diverso, es vital recordar y honrar las raíces y creencias que nos unen y nos fortalecen como sociedad.
 
-Para más información sobre la Ley N° 20.299 y el Día de las Iglesias Evangélicas y Protestantes, puedes visitar el [sitio web oficial de la Biblioteca del Congreso Nacional de Chile](https://www.bcn.cl/leychile/navegar?idNorma=279294).
+Para más información sobre la Ley N° 20.299 y el Día de las Iglesias Evangélicas y Protestantes, puedes visitar el [sitio web oficial de la Biblioteca del Congreso Nacional de Chile](https://www.bcn.cl/leychile/navegar?idLey=20299).
